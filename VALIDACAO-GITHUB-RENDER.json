@@ -1,0 +1,7 @@
+{
+  "javascript_syntax_errors": [],
+  "frontend_config": true,
+  "render_yaml": true,
+  "backend": true,
+  "github_workflow": true
+}

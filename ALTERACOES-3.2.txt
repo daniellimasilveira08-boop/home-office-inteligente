@@ -1,0 +1,10 @@
+HOME OFFICE INTELIGENTE 3.2
+
+- "Montar seu Setup" promovido ao topo do header.
+- Setup ganhou CTA prioritário na própria página.
+- Galeria removeu imagens SVG demonstrativas dos arrays de mídia.
+- Produtos com foto real existente mantêm a foto real como principal.
+- Para produtos sem foto real local, a mídia usa referência visual da página oficial do fabricante como solução temporária.
+- MX Master 3S e Dell U2725QE receberam imagens reais adicionais encontradas em páginas públicas de produto.
+
+IMPORTANTE: validar direitos/licenças de todas as imagens antes de publicar comercialmente.

@@ -1,0 +1,25 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Criar conta na Home Office Inteligente"><link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/products.css">
+<link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/hoi-2.css"><title>Criar conta | Home Office Inteligente</title><script src="js/app-config.js"></script><script src="js/api-client.js"></script><script src="js/auth-client.js"></script></head><body><div id="siteHeader"></div><main id="main">
+<section class="auth-v4"><div class="auth-shell"><div class="auth-v4-card">
+<aside class="auth-v4-side"><a class="brand" href="index.html"><span class="brand-mark">HO</span><span class="brand-copy"><strong style="color:#fff">Home Office</strong><small>Inteligente</small></span></a><div class="auth-v4-side-copy"><h2>Crie sua conta.</h2><p>Salve seus dados no backend da loja e depois use o mesmo e-mail e senha para entrar.</p></div><div class="auth-checks"><div class="auth-check"><i>✓</i><span>Cadastro persistido no servidor.</span></div><div class="auth-check"><i>✓</i><span>Senha protegida com scrypt e salt aleatório.</span></div><div class="auth-check"><i>✓</i><span>Pronto para evoluir para banco de dados real.</span></div></div></aside>
+<section class="auth-v4-form"><span class="hoi-kicker">Nova conta</span><h1>Criar cadastro</h1><p class="sub">Preencha seus dados para começar.</p>
+<form id="registerForm" novalidate>
+<div class="auth-two"><div class="auth-field"><label for="regName">Nome</label><input class="auth-input" id="regName" name="name" autocomplete="given-name" required></div><div class="auth-field"><label for="regSurname">Sobrenome</label><input class="auth-input" id="regSurname" name="surname" autocomplete="family-name" required></div></div>
+<div class="auth-field"><label for="regEmail">E-mail</label><input class="auth-input" id="regEmail" name="email" type="email" autocomplete="email" required placeholder="voce@email.com"></div>
+<div class="auth-field"><label for="regPhone">Telefone</label><input class="auth-input" id="regPhone" name="phone" autocomplete="tel" placeholder="(00) 00000-0000"></div>
+<div class="auth-field"><label for="regPassword">Senha</label><div class="auth-input-wrap"><input class="auth-input" id="regPassword" name="password" type="password" autocomplete="new-password" required placeholder="Mínimo 8 caracteres"><button class="auth-password-toggle" id="toggleRegPassword" type="button">Mostrar</button></div><div class="password-strength"><div class="password-track"><span id="passwordStrengthBar"></span></div><small class="password-label" id="passwordStrengthText">Use letras e números.</small></div></div>
+<div class="auth-field"><label for="regConfirm">Confirmar senha</label><div class="auth-input-wrap"><input class="auth-input" id="regConfirm" name="confirm" type="password" autocomplete="new-password" required><button class="auth-password-toggle" id="toggleRegConfirm" type="button">Mostrar</button></div></div>
+<label style="display:flex;gap:8px;align-items:flex-start;margin-top:14px;font-size:9px;color:#667085"><input type="checkbox" id="terms" required style="margin-top:2px"> <span>Li e aceito os <a class="auth-link" href="privacidade.html">termos e política de privacidade</a>.</span></label>
+<button class="auth-submit" id="registerSubmit">Criar minha conta</button>
+<div class="auth-state" id="registerState" role="status" aria-live="polite"></div>
+</form>
+<div class="auth-bottom">Já possui cadastro? <a href="login.html">Entrar</a></div>
+</section></div></div></section></main><div id="siteFooter"></div>
+<script src="js/products.js" defer></script><script src="js/hoi-core.js" defer></script><script src="js/hoi-layout.js" defer></script><script src="js/register-v4.js" defer></script></body></html>

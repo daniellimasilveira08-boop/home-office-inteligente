@@ -1,0 +1,14 @@
+{
+  "javascript_node_syntax": "PASS",
+  "auth_routes": "PASS",
+  "password_storage": "scrypt + random salt",
+  "session_storage": "random opaque token; SHA-256 token hash server-side",
+  "login_rate_limit": "PASS",
+  "registration_rate_limit": "PASS",
+  "temporary_lockout": "5 failed passwords => 10 minutes",
+  "pages": [
+    "login.html",
+    "cadastro.html",
+    "perfil.html"
+  ]
+}

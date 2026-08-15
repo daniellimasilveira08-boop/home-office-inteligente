@@ -1,0 +1,1 @@
+const C='hoi-2.0-v1';const A=['./','./index.html','./offline.html','./css/hoi-2.css','./js/hoi-core.js','./js/hoi-layout.js'];self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(A))));self.addEventListener('fetch',e=>e.respondWith(fetch(e.request).catch(()=>caches.match(e.request).then(r=>r||caches.match('./offline.html')))));
